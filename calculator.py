@@ -4,10 +4,10 @@ def calculator():
     num2=float(input("Enter 2nd no.: "))
     operation=input('''
     Please type math operation:
-    +
-    -
-    *
-    /
+    + for Addition
+    - for Subtraction
+    * for Multiplication
+    / for Division
     ''')
     if operation=='+':
         print(num1+num2)
